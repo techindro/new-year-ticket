@@ -1,0 +1,9 @@
+<!-- Paste this just ABOVE the big "BuildforBharat" section of your page -->
+<iframe id="passStudio" src="build-for-bharat.html" title="Build for Bharat New Year Pass"
+        style="display:block;width:100%;height:1200px;border:0;background:#1e293b"></iframe>
+<script>
+  window.addEventListener('message', function (e) {
+    var f = document.getElementById('passStudio');
+    if (e.source === f.contentWindow && e.data && e.data.passHeight) f.style.height = e.data.passHeight + 'px';
+  });
+</script>
